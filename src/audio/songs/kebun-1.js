@@ -1,0 +1,50 @@
+const MELODY = [
+  "C5/1 F5/1 A5/1",
+  "F5/1.5 E5/0.5 D5/1",
+  "D5/1 F5/1 Bb5/1",
+  "G5/1.5 E5/0.5 C5/1",
+  "C5/1 F5/1 A5/0.5 C6/0.5",
+  "A5/1.5 G5/0.5 E5/1",
+  "D5/1 F5/0.5 E5/0.5 G5/1",
+  "F5/2 r/1",
+  "A5/1.5 G5/0.5 F5/1",
+  "F5/1 Bb5/1 D6/1",
+  "C6/2 A5/1",
+  "G5/1.5 F5/0.5 E5/1",
+  "F5/0.5 D5/0.5 F5/1 Bb5/1",
+  "C6/1 A5/1 E5/1",
+  "Bb5/1.5 A5/0.5 F5/1",
+  "G5/2 E5/1",
+];
+
+const PROGRESSION = ["F", "Dm", "Bb", "C", "F", "Am", "Bb/1.5 C/1.5", "F", "Dm", "Bb", "F", "C", "Bb", "Am", "Gm7", "C7"];
+
+export default {
+  id: "kebun-1",
+  title: "Night Garden Lullaby",
+  bpm: 90,
+  beatsPerBar: 3,
+  level: 1.05,
+  key: "F",
+  scale: "major",
+  chords: {
+    F: "F3 A3 C4",
+    Dm: "D4 F4 A4",
+    Bb: "Bb3 D4 F4",
+    C: "C4 E4 G4",
+    Am: "A3 C4 E4",
+    Gm7: "G3 Bb3 D4 F4",
+    C7: "C4 E4 G4 Bb4",
+  },
+  progression: [...PROGRESSION, ...PROGRESSION],
+  echo: { beats: 0.75, feedback: 0.3, tone: 2400 },
+  reverb: { seconds: 2.4, decay: 3 },
+  parts: [
+    { name: "pad", voice: "softPad", pattern: "*/3", per: "chord", level: 0.06, reverb: 0.25, tone: { freq: 950, q: 0.5, sway: { rate: 0.08, depth: 220 } } },
+    { name: "bass", voice: "softBass", octave: -1, pattern: "0/2 2/1", gate: 0.9, level: 0.18 },
+    { name: "lead", voice: "musicBox", notes: MELODY, level: 0.15, echo: 0.3, reverb: 0.2 },
+    { name: "harp", voice: "harp", pattern: "r/0.5 0/0.5 1/0.5 2/0.5 1/0.5 3/0.5", bars: [16, 32], level: 0.045, echo: 0.35, pan: 0.25 },
+    { name: "tick", hits: "tick/1@1 tick/1@0.6 tick/1@0.6", bars: [4, 32], level: 0.13, pan: -0.2 },
+  ],
+  jingle: { voice: "celesta" },
+};

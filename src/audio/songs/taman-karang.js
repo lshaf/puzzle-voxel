@@ -1,0 +1,58 @@
+const MELODY = [
+  "B4/3 G#4/2 A#4/1",
+  "C#5/4 A#4/2",
+  "D#5/2 E5/1 B4/3",
+  "A#4/3 F#4/3",
+  "G#4/2 B4/1 E5/2 D#5/1",
+  "D#5/3 B4/2 F#4/1",
+  "C#5/2 E5/1 G#5/3",
+  "F#5/4 r/2",
+  "B4/2 E5/1 G#5/2 F#5/1",
+  "A#5/3 G#5/2 F#5/1",
+  "D#5/3 F#5/2 D#5/1",
+  "E5/4 C#5/2",
+  "C#5/2 E5/1 A5/2 G#5/1",
+  "F#5/3 D#5/3",
+  "E5/2 D#5/1 B4/3",
+  "A#4/2 C#5/1 F#5/3",
+  "E5/3 C#5/2 B4/1",
+  "B4/6",
+];
+
+const BUBBLES = ["r/1.5 B5/0.5 r/2 E6/0.5 r/1.5", "r/6", "r/3 G#5/0.5 r/1 D#6/0.5 r/1", "r/0.5 F#6/0.5 r/5"];
+
+export default {
+  id: "taman-karang",
+  title: "Coral Garden Drift",
+  bpm: 105,
+  beatsPerBar: 6,
+  level: 1.2,
+  key: "E",
+  scale: "lydian",
+  voices: {
+    vibe: { preset: "rhodes", fm: { ratio: 1, index: 0.55, decay: 0.5, sustain: 0.12 }, decay: 1.6, sustain: 0.2, release: 0.6 },
+    bubble: { preset: "drip", bend: { from: -5, time: 0.04 }, decay: 0.12 },
+  },
+  chords: {
+    Emaj7: "E3 G#3 B3 D#4",
+    FE: "E3 F#3 A#3 C#4",
+    "C#m7": "C#3 G#3 B3 E4",
+    "G#m7": "G#2 D#3 F#3 B3",
+    Amaj7: "A2 E3 G#3 C#4",
+    Bsus: "B2 E3 F#3 B3",
+    B: "B2 F#3 B3 D#4",
+  },
+  progression: ["Emaj7", "FE", "Emaj7", "FE", "C#m7", "G#m7", "Amaj7", "Bsus", "Emaj7", "FE", "G#m7", "C#m7", "Amaj7", "B", "Emaj7", "FE", "Amaj7", "Bsus"],
+  echo: { beats: 1.5, feedback: 0.35, tone: 2000 },
+  reverb: { seconds: 4, decay: 2.4, tone: 3200 },
+  parts: [
+    { name: "pad", voice: "warmPad", pattern: "*/6", per: "chord", level: 0.05, reverb: 0.55, tone: { freq: 900, q: 0.5, sway: { rate: 0.07, depth: 350 } } },
+    { name: "bass", voice: "roundBass", octave: -1, pattern: "0/4.5 0/1.5@0.6", gate: 0.95, level: 0.08 },
+    { name: "lead", voice: "vibe", notes: MELODY, level: 0.13, echo: 0.35, reverb: 0.45, pan: 0.1 },
+    { name: "bell-chords", voice: { preset: "glassBell", decay: 2, fm: null }, octave: 1, pattern: ["*/6", "r/6"], strum: 0.05, level: 0.022, reverb: 0.5, pan: -0.2 },
+    { name: "bubble-pluck", voice: "bubble", octave: 1, pattern: ["r/1 3/0.5 4/0.5 r/2 5/0.5 r/1.5", "r/3 4/0.5 5/0.5 6/0.5 r/1.5"], level: 0.04, echo: 0.5, reverb: 0.4, pan: 0.4 },
+    { name: "bubbles", voice: "bubble", notes: BUBBLES, bars: [8, 18], level: 0.03, echo: 0.6, reverb: 0.5, pan: -0.45 },
+    { name: "waves", hits: ["wave/6@0.85", "r/6"], level: 0.045, reverb: 0.3 },
+  ],
+  jingle: { voice: "vibe", level: 0.2 },
+};

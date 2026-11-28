@@ -1,0 +1,567 @@
+{
+ "frames": [
+  {
+   "filename": "fairy-carry-back 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 1",
+   "frame": {
+    "x": 72,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 2",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 3",
+   "frame": {
+    "x": 216,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 4",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 5",
+   "frame": {
+    "x": 0,
+    "y": 60,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 6",
+   "frame": {
+    "x": 72,
+    "y": 60,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 7",
+   "frame": {
+    "x": 144,
+    "y": 60,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 8",
+   "frame": {
+    "x": 216,
+    "y": 60,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 9",
+   "frame": {
+    "x": 288,
+    "y": 60,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 10",
+   "frame": {
+    "x": 0,
+    "y": 120,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 11",
+   "frame": {
+    "x": 72,
+    "y": 120,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 12",
+   "frame": {
+    "x": 144,
+    "y": 120,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 13",
+   "frame": {
+    "x": 216,
+    "y": 120,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 14",
+   "frame": {
+    "x": 288,
+    "y": 120,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 15",
+   "frame": {
+    "x": 0,
+    "y": 180,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 16",
+   "frame": {
+    "x": 72,
+    "y": 180,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 17",
+   "frame": {
+    "x": 144,
+    "y": 180,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 18",
+   "frame": {
+    "x": 216,
+    "y": 180,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 19",
+   "frame": {
+    "x": 288,
+    "y": 180,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 20",
+   "frame": {
+    "x": 0,
+    "y": 240,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 21",
+   "frame": {
+    "x": 72,
+    "y": 240,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 22",
+   "frame": {
+    "x": 144,
+    "y": 240,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-back 23",
+   "frame": {
+    "x": 216,
+    "y": 240,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "fairy-carry-back.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 360,
+   "h": 300
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "fairy-carry-back",
+    "from": 0,
+    "to": 23,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "fairy/fairy-carry-back",
+   "name": "Fairy carry back",
+   "fps": 30,
+   "loop": true,
+   "frames": 24,
+   "frameSize": [
+    72,
+    60
+   ],
+   "pivot": [
+    36,
+    32
+   ],
+   "columns": 5
+  }
+ }
+}

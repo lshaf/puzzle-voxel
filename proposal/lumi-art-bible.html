@@ -1,0 +1,326 @@
+<title>Lumi Art Bible</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Nunito:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root {
+  --bg: #17121f;
+  --surface: #211a2c;
+  --sunk: #120e19;
+  --line: #3a2e4a;
+  --fg: #efe6f5;
+  --muted: #a596b5;
+  --mint: #4fd6c8;
+  --pink: #f2708e;
+  --gold: #ffd27a;
+  --display: "Pixelify Sans", "Courier New", monospace;
+  --body: "Nunito", "Trebuchet MS", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.6 var(--body);
+  padding-block: 0 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 1080px; margin: 0 auto; display: grid; gap: 4rem; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; text-wrap: balance; margin: 0; letter-spacing: 0.01em; }
+h1 { font-size: clamp(2.6rem, 7vw, 4.6rem); line-height: 1; }
+h2 { font-size: 1.9rem; line-height: 1.1; }
+h3 { font-size: 1.15rem; }
+p { margin: 0; max-width: 65ch; }
+.muted { color: var(--muted); }
+.label { font: 600 0.72rem/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--mint); }
+code, .mono { font-family: var(--mono); font-size: 0.85em; }
+img.px { image-rendering: pixelated; display: block; max-width: 100%; height: auto; }
+section { display: grid; gap: 1.5rem; }
+.head { display: grid; gap: 0.6rem; }
+
+.hero {
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2.5rem; align-items: center;
+  padding-block: 3rem 0;
+}
+.hero-art { background: var(--sunk); border: 1px solid var(--line); border-radius: 4px; display: grid; place-items: center; padding: 1rem; }
+.hero-art img { width: 100%; max-width: 420px; }
+.hero-copy { display: grid; gap: 1.2rem; min-width: 0; }
+.hero-copy h1 span { color: var(--mint); }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.facts div { background: var(--bg); padding: 0.8rem 0.9rem; display: grid; gap: 0.2rem; }
+.facts b { font: 600 1.25rem/1.1 var(--mono); font-variant-numeric: tabular-nums; }
+.facts small { color: var(--muted); font-size: 0.8rem; line-height: 1.3; }
+
+.palette { display: grid; gap: 1.4rem; }
+.ramp { display: grid; gap: 0.5rem; }
+.ramp-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 0.5rem; }
+.sw { border: 1px solid var(--line); border-radius: 3px; overflow: hidden; background: var(--surface); }
+.sw i { display: block; height: 52px; }
+.sw div { padding: 0.45rem 0.55rem; display: grid; gap: 0.1rem; }
+.sw b { font: 600 0.78rem/1.2 var(--mono); }
+.sw small { color: var(--muted); font-size: 0.75rem; line-height: 1.25; }
+
+.rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2.5rem; }
+.rule { display: grid; gap: 0.3rem; padding-top: 0.9rem; border-top: 1px solid var(--line); min-width: 0; }
+
+.anims { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.anims.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.anims.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cast { display: grid; gap: 2.5rem; }
+.who { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: 1.5rem; align-items: start; }
+.who-head { display: grid; gap: 0.5rem; padding-top: 0.9rem; border-top: 1px solid var(--line); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; min-width: 0; }
+.card .art { background: var(--sunk); display: grid; place-items: center; padding: 0.75rem; min-height: 170px; }
+.card .art img { width: 100%; max-height: 260px; object-fit: contain; }
+.card .meta { padding: 0.9rem 1rem 1rem; display: grid; gap: 0.35rem; align-content: start; }
+.spec { font: 400 0.75rem/1.4 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.vfx { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+.vfx .art { min-height: 170px; }
+.use { display: inline-block; font: 600 0.7rem/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--bg); background: var(--mint); padding: 0.3rem 0.45rem; border-radius: 2px; justify-self: start; }
+.use.pink { background: var(--pink); }
+.use.gold { background: var(--gold); }
+
+.turn { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.turn-col { display: grid; gap: 1.5rem; }
+.turn figure { margin: 0; display: grid; gap: 0.5rem; background: var(--sunk); border: 1px solid var(--line); border-radius: 4px; padding: 0.75rem; }
+.turn img { width: 100%; height: auto; }
+.turn figcaption { color: var(--muted); font-size: 0.85rem; }
+.turn figcaption b { color: var(--fg); }
+.next { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2.5rem; }
+.next ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.35rem; }
+.next li::marker { color: var(--mint); }
+.foot { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+
+@media (max-width: 1000px) { .anims { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .hero, .rules, .next { grid-template-columns: 1fr; }
+  .anims, .anims.two, .anims.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .who { grid-template-columns: 1fr; }
+  .turn { grid-template-columns: 1fr; }
+  .facts { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
+</style>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-copy">
+      <span class="label">Art bible · v0.4 · Room escape for kids</span>
+      <h1>Meet <span>Lumi</span></h1>
+      <p>A tiny leaf-capped fairy trapped inside a toymaker's workshop. She is small enough to slip through a keyhole and light enough to ride a draft, but too weak to lift a book. Every puzzle in the game comes from that.</p>
+      <div class="facts">
+        <div><b>15 px</b><small>body height, cap to toes</small></div>
+        <div><b>~32 px</b><small>wing span while hovering</small></div>
+        <div><b>480×270</b><small>internal resolution, integer upscale</small></div>
+      </div>
+    </div>
+    <div class="hero-art"><img class="px" src="fairy/hover.gif" alt="Lumi hovering: pink hair, green leaf cap and tunic, four glassy mint wings beating, dust falling"></div>
+  </header>
+
+  <section>
+    <div class="head">
+      <span class="label">01 · Palette</span>
+      <h2>Cool fairy on a warm room</h2>
+      <p class="muted">Lumi uses cool mint and pink so she stays easy to spot against warm wood. The room ramps are proposed and get locked when the first room is modeled.</p>
+    </div>
+    <div class="palette">
+      <div class="ramp">
+        <h3>Wings and magic</h3>
+        <div class="ramp-row">
+          <div class="sw"><i style="background:#0f3b4a"></i><div><b>#0f3b4a</b><small>wing shadow</small></div></div>
+          <div class="sw"><i style="background:#1f7f8a"></i><div><b>#1f7f8a</b><small>wing root</small></div></div>
+          <div class="sw"><i style="background:#4fd6c8"></i><div><b>#4fd6c8</b><small>wing body, glow</small></div></div>
+          <div class="sw"><i style="background:#a8fff0"></i><div><b>#a8fff0</b><small>wing rim, vein</small></div></div>
+          <div class="sw"><i style="background:#ffffff"></i><div><b>#ffffff</b><small>tip shine, sparks</small></div></div>
+          <div class="sw"><i style="background:#fff3a0"></i><div><b>#fff3a0</b><small>fairy dust fleck</small></div></div>
+        </div>
+      </div>
+      <div class="ramp">
+        <h3>Lumi</h3>
+        <div class="ramp-row">
+          <div class="sw"><i style="background:#ffc2cf"></i><div><b>#ffc2cf</b><small>hair light</small></div></div>
+          <div class="sw"><i style="background:#f2708e"></i><div><b>#f2708e</b><small>hair</small></div></div>
+          <div class="sw"><i style="background:#b8456a"></i><div><b>#b8456a</b><small>hair shadow</small></div></div>
+          <div class="sw"><i style="background:#9be86a"></i><div><b>#9be86a</b><small>leaf light</small></div></div>
+          <div class="sw"><i style="background:#4fb04a"></i><div><b>#4fb04a</b><small>leaf, tunic</small></div></div>
+          <div class="sw"><i style="background:#2f7a3c"></i><div><b>#2f7a3c</b><small>leaf shadow</small></div></div>
+          <div class="sw"><i style="background:#ffe0c4"></i><div><b>#ffe0c4</b><small>skin</small></div></div>
+          <div class="sw"><i style="background:#f0b096"></i><div><b>#f0b096</b><small>skin shade</small></div></div>
+          <div class="sw"><i style="background:#ff9aa8"></i><div><b>#ff9aa8</b><small>blush</small></div></div>
+          <div class="sw"><i style="background:#2b1d3a"></i><div><b>#2b1d3a</b><small>outline, eyes</small></div></div>
+        </div>
+      </div>
+      <div class="ramp">
+        <h3>Workshop (proposed)</h3>
+        <div class="ramp-row">
+          <div class="sw"><i style="background:#3b2418"></i><div><b>#3b2418</b><small>wood shadow</small></div></div>
+          <div class="sw"><i style="background:#6b3f26"></i><div><b>#6b3f26</b><small>dark wood</small></div></div>
+          <div class="sw"><i style="background:#a0623a"></i><div><b>#a0623a</b><small>wood</small></div></div>
+          <div class="sw"><i style="background:#d89a5e"></i><div><b>#d89a5e</b><small>wood light</small></div></div>
+          <div class="sw"><i style="background:#f4d29c"></i><div><b>#f4d29c</b><small>lamp-lit edge</small></div></div>
+          <div class="sw"><i style="background:#1a1426"></i><div><b>#1a1426</b><small>night shadow</small></div></div>
+          <div class="sw"><i style="background:#ffd27a"></i><div><b>#ffd27a</b><small>warm light, glow</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="head">
+      <span class="label">02 · Rules</span>
+      <h2>How everything is drawn</h2>
+    </div>
+    <div class="rules">
+      <div class="rule"><h3>One pixel grid</h3><p class="muted">The 3D room renders to 480×270 and scales up by whole numbers: ×4 gives 1920×1080. Nearest-neighbour, never smoothed. Every view is 1 world cm per pixel, so sprites stay crisp.</p></div>
+      <div class="rule"><h3>1 px is about 1 cm</h3><p class="muted">The workshop is 320 × 180 cm with 180 cm walls. The wardrobe is 160 px tall and Lumi is 15, so the room feels huge around her.</p></div>
+      <div class="rule"><h3>Outlines on living things only</h3><p class="muted">Lumi and the critters get a 1 px plum outline (<code>#2b1d3a</code>). Props get their edges from the toon render, so characters always pop from the room.</p></div>
+      <div class="rule"><h3>Light from the top left</h3><p class="muted">Brighter step on top-left faces, darker step bottom-right. White is reserved for the hottest point: a wing tip, a spark, a solved puzzle.</p></div>
+      <div class="rule"><h3>Glass, smoke and light only are see-through</h3><p class="muted">Wings, glow, dust and steam blend truly. Everything else is solid pixels. No checkerboard dithering for soft things.</p></div>
+      <div class="rule"><h3>Nothing scary</h3><p class="muted">No jump scares, no dark-red palettes, no sudden loud flashes. Hazards look sleepy or sticky, never threatening.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="head">
+      <span class="label">03 · Lumi animations</span>
+      <h2>Seven moves, all done</h2>
+      <p class="muted">Each is code, so it can be recolored or re-timed, and each exports a sprite sheet with Aseprite-style JSON. "Play once" moves start and end in the hover pose, so they slot between loops without a pop. Previews are at 4×.</p>
+    </div>
+    <div class="anims">
+      <article class="card">
+        <div class="art"><img class="px" src="fairy/hover.gif" alt="Hover"></div>
+        <div class="meta"><h3>Hover</h3><p class="muted">Idle in the air. Wings beat 5 times a second, body bobs, dust falls.</p><span class="spec">1.2 s · 36 frames · loop</span></div>
+      </article>
+      <article class="card">
+        <div class="art"><img class="px" src="fairy/fly.gif" alt="Fly"></div>
+        <div class="meta"><h3>Fly</h3><p class="muted">Tap-to-fly travel. Leans in, wings sweep back, dust streams behind. Mirror to fly left.</p><span class="spec">0.8 s · 24 frames · loop</span></div>
+      </article>
+      <article class="card">
+        <div class="art"><img class="px" src="fairy/glow.gif" alt="Glow ability"></div>
+        <div class="meta"><h3>Glow ability</h3><p class="muted">Her light in dark corners. A warm pool breathes around her. The flashlight puzzle.</p><span class="spec">2.4 s · 72 frames · loop</span></div>
+      </article>
+      <article class="card">
+        <div class="art"><img class="px" src="fairy/cheer.gif" alt="Cheer"></div>
+        <div class="meta"><h3>Cheer</h3><p class="muted">Puzzle solved. Dip, pop up with arms high and a twirl, a ring of stars, float down.</p><span class="spec">1.6 s · 48 frames · play once</span></div>
+      </article>
+      <article class="card">
+        <div class="art"><img class="px" src="fairy/carry.gif" alt="Carry"></div>
+        <div class="meta"><h3>Carry</h3><p class="muted">Hauls a brass key nearly as long as she is. Hard, fast flaps and a heavy sag.</p><span class="spec">0.8 s · 24 frames · loop</span></div>
+      </article>
+      <article class="card">
+        <div class="art"><img class="px" src="fairy/walk-wet.gif" alt="Walk, wet wings"></div>
+        <div class="meta"><h3>Walk, wet wings</h3><p class="muted">Soaked by a drip. Wings droop and dull, she trudges and drips until they dry.</p><span class="spec">1.0 s · 30 frames · loop</span></div>
+      </article>
+      <article class="card">
+        <div class="art"><img class="px" src="fairy/bump.gif" alt="Bump on glass"></div>
+        <div class="meta"><h3>Bump on glass</h3><p class="muted">Flies into a pane she can't see. Squash, ping, bounce back, dizzy stars.</p><span class="spec">1.8 s · 54 frames · play once</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="head">
+      <span class="label">04 · The cast</span>
+      <h2>Three friends in the workshop</h2>
+      <p class="muted">Same rules as Lumi: plum outline, light from the top left, warm colors so they belong to the room. Sizes follow 1 px ≈ 1 cm, so the cat is huge next to her.</p>
+    </div>
+    <div class="cast">
+      <div class="who">
+        <div class="who-head"><span class="use gold">Hint helper</span><h3>Tock the owl</h3><p class="muted">An old owl who lives on the cuckoo clock. Ask him and he points the way. About 20×28 px.</p></div>
+        <div class="anims two">
+      <article class="card">
+        <div class="art"><img class="px" src="cast/owl-idle.gif" alt="Idle"></div>
+        <div class="meta"><h3>Idle</h3><p class="muted">Slow breathing, a blink, a head tilt each way.</p><span class="spec">4.0 s · 120 frames · loop</span></div>
+      </article>
+      <article class="card">
+        <div class="art"><img class="px" src="cast/owl-hint.gif" alt="Hint"></div>
+        <div class="meta"><h3>Hint</h3><p class="muted">Hoots, lifts a wing to point, a glowing question mark bobs overhead.</p><span class="spec">2.4 s · 72 frames · loop</span></div>
+      </article>
+        </div>
+      </div>
+      <div class="who">
+        <div class="who-head"><span class="use pink">Hazard</span><h3>Biscuit the cat</h3><p class="muted">The toymaker's ginger tabby, asleep on the rug. Too much noise and she stirs. Never scary, just in the way. About 44×20 px.</p></div>
+        <div class="anims two">
+      <article class="card">
+        <div class="art"><img class="px" src="cast/cat-sleep.gif" alt="Sleep"></div>
+        <div class="meta"><h3>Sleep</h3><p class="muted">Sides rise and fall, tail tip twitches, Zs float up.</p><span class="spec">3.2 s · 96 frames · loop</span></div>
+      </article>
+      <article class="card">
+        <div class="art"><img class="px" src="cast/cat-stir.gif" alt="Stir"></div>
+        <div class="meta"><h3>Stir</h3><p class="muted">Ear flicks, one green eye opens, tail thumps, a warning mark. Then back to sleep.</p><span class="spec">2.4 s · 72 frames · loop</span></div>
+      </article>
+        </div>
+      </div>
+      <div class="who">
+        <div class="who-head"><span class="use">Co-op partner</span><h3>Pebble the mouse</h3><p class="muted">Lumi's ground friend in a blue neckerchief. He can't fly, but he is strong: he pushes blocks, pulls strings and chews through thread. About 18×12 px.</p></div>
+        <div class="anims three">
+      <article class="card">
+        <div class="art"><img class="px" src="cast/mouse-idle.gif" alt="Idle"></div>
+        <div class="meta"><h3>Idle</h3><p class="muted">Nose twitches, whiskers quiver, tail sways, a blink.</p><span class="spec">2.4 s · 72 frames · loop</span></div>
+      </article>
+      <article class="card">
+        <div class="art"><img class="px" src="cast/mouse-walk.gif" alt="Walk"></div>
+        <div class="meta"><h3>Walk</h3><p class="muted">Quick steps, a bounce, tail and scarf trailing.</p><span class="spec">0.4 s · 12 frames · loop</span></div>
+      </article>
+      <article class="card">
+        <div class="art"><img class="px" src="cast/mouse-push.gif" alt="Push"></div>
+        <div class="meta"><h3>Push</h3><p class="muted">Head down against a toy block, feet scrabbling, dust puffs.</p><span class="spec">0.9 s · 27 frames · loop</span></div>
+      </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="head">
+      <span class="label">04b · Turnarounds</span>
+      <h2>Every move from every side</h2>
+      <p class="muted">Each animation exists in three views: side, front and back. The left side is the right side mirrored. In the game a character faces a direction in the room, and the view that matches the camera plays, so turning the camera shows the side you would really see. Columns are side, front, back; one row per animation.</p>
+    </div>
+    <div class="turn">
+      <figure><img class="px" src="turnaround/lumi.png" alt="Lumi turnaround: hover, fly, glow, cheer, carry, walk wet, bump, each in side, front and back"><figcaption><b>Lumi</b> · hover, fly, glow, cheer, carry, walk wet, bump</figcaption></figure>
+      <div class="turn-col">
+        <figure><img class="px" src="turnaround/tock.png" alt="Tock turnaround: idle and hint in side, front and back"><figcaption><b>Tock</b> · idle, hint</figcaption></figure>
+        <figure><img class="px" src="turnaround/biscuit.png" alt="Biscuit turnaround: sleep and stir in side, front and back"><figcaption><b>Biscuit</b> · sleep, stir</figcaption></figure>
+        <figure><img class="px" src="turnaround/pebble.png" alt="Pebble turnaround: idle, walk and push in side, front and back"><figcaption><b>Pebble</b> · idle, walk, push</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="head">
+      <span class="label">05 · Effects</span>
+      <h2>Ready-made effects, picked for the game</h2>
+      <p class="muted">From the pixelfx library (MIT). Each is used as is or recolored to the wing ramp.</p>
+    </div>
+    <div class="vfx">
+      <article class="card"><div class="art"><img class="px" src="vfx/collect-burst.gif" alt="Collect burst in mint"></div><div class="meta"><span class="use">Pick up</span><h3>Collect burst</h3><p class="muted">Lumi grabs a button, key or bead.</p></div></article>
+      <article class="card"><div class="art"><img class="px" src="vfx/poof.gif" alt="Poof in mint"></div><div class="meta"><span class="use">Fairy dust</span><h3>Poof</h3><p class="muted">Dust reveals hidden writing, or two items combine.</p></div></article>
+      <article class="card"><div class="art"><img class="px" src="vfx/healing-bloom.gif" alt="Flower blooming"></div><div class="meta"><span class="use pink">Puzzle</span><h3>Bloom</h3><p class="muted">Pollinate a flower and it grows a vine bridge.</p></div></article>
+      <article class="card"><div class="art"><img class="px" src="vfx/drip.gif" alt="Water drip"></div><div class="meta"><span class="use pink">Hazard</span><h3>Drip</h3><p class="muted">A leaky pipe soaks her wings. She walks until they dry.</p></div></article>
+      <article class="card"><div class="art"><img class="px" src="vfx/sleep.gif" alt="Sleeping Zs"></div><div class="meta"><span class="use pink">Hazard</span><h3>Sleep</h3><p class="muted">Zs over the workshop cat. Sneak past, don't wake it.</p></div></article>
+      <article class="card"><div class="art"><img class="px" src="vfx/confetti.gif" alt="Confetti"></div><div class="meta"><span class="use gold">Reward</span><h3>Confetti</h3><p class="muted">The room is escaped.</p></div></article>
+      <article class="card"><div class="art"><img class="px" src="vfx/iris.gif" alt="Iris transition"></div><div class="meta"><span class="use gold">Transition</span><h3>Iris</h3><p class="muted">Closes on Lumi between rooms.</p></div></article>
+      <article class="card"><div class="art"><img class="px" src="vfx/god-rays.gif" alt="God rays"></div><div class="meta"><span class="use">Ambience</span><h3>Window light</h3><p class="muted">Dusty light shafts through the workshop window.</p></div></article>
+      <article class="card"><div class="art"><img class="px" src="vfx/fireflies.gif" alt="Fireflies"></div><div class="meta"><span class="use">Ambience</span><h3>Fireflies</h3><p class="muted">The garden she escapes to at the end.</p></div></article>
+    </div>
+  </section>
+
+  <section>
+    <div class="head">
+      <span class="label">06 · The workshop</span>
+      <h2>Room 1 is built</h2>
+      <p>Open <a href="workshop-room.html" style="color:var(--mint)">workshop-room.html</a> to walk around it. Tap the room to fly Lumi, tap Tock for a hint, and turn the view with the buttons or the ← → keys. G toggles her glow, C makes her cheer.</p>
+    </div>
+    <div class="next">
+      <div class="rule"><h3>In the room</h3><ul class="muted"><li>Workbench with a glass jar (key inside), music box, letter blocks, desk lamp</li><li>Wardrobe with a thimble and button hidden on top</li><li>Cuckoo clock where Tock sits, tool board, moonlit window</li><li>Bookshelf, rug for Biscuit, toy chest, ball, stool, mouse hole for Pebble</li></ul></div>
+      <div class="rule"><h3>How it works</h3><ul class="muted"><li>Low-poly 3D, toon-lit, rendered at 480×270 and snapped to the palette with ink edges</li><li>Four views: front, right, back, left. The wall nearest the camera is cut away</li><li>Characters face a direction in the room and switch between side, front and back sprites as the camera turns</li><li>Biscuit stirs if Lumi flies low near her. Pebble wanders and pushes a block</li></ul></div>
+    </div>
+  </section>
+
+  <p class="foot">Lumi is an original character. Sprites are generated from code in <code>art/fx/fairy/</code> and <code>art/fx/cast/</code>, and exported to <code>art/sprites/</code> as PNG sheets with JSON. Effects are from pixelfx (MIT).</p>
+</div>

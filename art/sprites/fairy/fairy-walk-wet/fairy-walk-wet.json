@@ -1,0 +1,699 @@
+{
+ "frames": [
+  {
+   "filename": "fairy-walk-wet 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 1",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 2",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 3",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 4",
+   "frame": {
+    "x": 256,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 5",
+   "frame": {
+    "x": 0,
+    "y": 44,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 6",
+   "frame": {
+    "x": 64,
+    "y": 44,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 7",
+   "frame": {
+    "x": 128,
+    "y": 44,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 8",
+   "frame": {
+    "x": 192,
+    "y": 44,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 9",
+   "frame": {
+    "x": 256,
+    "y": 44,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 10",
+   "frame": {
+    "x": 0,
+    "y": 88,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 11",
+   "frame": {
+    "x": 64,
+    "y": 88,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 12",
+   "frame": {
+    "x": 128,
+    "y": 88,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 13",
+   "frame": {
+    "x": 192,
+    "y": 88,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 14",
+   "frame": {
+    "x": 256,
+    "y": 88,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 15",
+   "frame": {
+    "x": 0,
+    "y": 132,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 16",
+   "frame": {
+    "x": 64,
+    "y": 132,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 17",
+   "frame": {
+    "x": 128,
+    "y": 132,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 18",
+   "frame": {
+    "x": 192,
+    "y": 132,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 19",
+   "frame": {
+    "x": 256,
+    "y": 132,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 20",
+   "frame": {
+    "x": 0,
+    "y": 176,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 21",
+   "frame": {
+    "x": 64,
+    "y": 176,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 22",
+   "frame": {
+    "x": 128,
+    "y": 176,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 23",
+   "frame": {
+    "x": 192,
+    "y": 176,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 24",
+   "frame": {
+    "x": 256,
+    "y": 176,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 25",
+   "frame": {
+    "x": 0,
+    "y": 220,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 26",
+   "frame": {
+    "x": 64,
+    "y": 220,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 27",
+   "frame": {
+    "x": 128,
+    "y": 220,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 28",
+   "frame": {
+    "x": 192,
+    "y": 220,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-walk-wet 29",
+   "frame": {
+    "x": 256,
+    "y": 220,
+    "w": 64,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 44
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "fairy-walk-wet.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 320,
+   "h": 264
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "fairy-walk-wet",
+    "from": 0,
+    "to": 29,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "fairy/fairy-walk-wet",
+   "name": "Fairy walk wet",
+   "fps": 30,
+   "loop": true,
+   "frames": 30,
+   "frameSize": [
+    64,
+    44
+   ],
+   "pivot": [
+    36,
+    38
+   ],
+   "columns": 5
+  }
+ }
+}

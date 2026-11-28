@@ -1,0 +1,567 @@
+{
+ "frames": [
+  {
+   "filename": "fairy-carry-crank 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 1",
+   "frame": {
+    "x": 72,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 2",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 3",
+   "frame": {
+    "x": 216,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 4",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 5",
+   "frame": {
+    "x": 0,
+    "y": 60,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 6",
+   "frame": {
+    "x": 72,
+    "y": 60,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 7",
+   "frame": {
+    "x": 144,
+    "y": 60,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 8",
+   "frame": {
+    "x": 216,
+    "y": 60,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 9",
+   "frame": {
+    "x": 288,
+    "y": 60,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 10",
+   "frame": {
+    "x": 0,
+    "y": 120,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 11",
+   "frame": {
+    "x": 72,
+    "y": 120,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 12",
+   "frame": {
+    "x": 144,
+    "y": 120,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 13",
+   "frame": {
+    "x": 216,
+    "y": 120,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 14",
+   "frame": {
+    "x": 288,
+    "y": 120,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 15",
+   "frame": {
+    "x": 0,
+    "y": 180,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 16",
+   "frame": {
+    "x": 72,
+    "y": 180,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 17",
+   "frame": {
+    "x": 144,
+    "y": 180,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 18",
+   "frame": {
+    "x": 216,
+    "y": 180,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 19",
+   "frame": {
+    "x": 288,
+    "y": 180,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 20",
+   "frame": {
+    "x": 0,
+    "y": 240,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 21",
+   "frame": {
+    "x": 72,
+    "y": 240,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 22",
+   "frame": {
+    "x": 144,
+    "y": 240,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-carry-crank 23",
+   "frame": {
+    "x": 216,
+    "y": 240,
+    "w": 72,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 60
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "fairy-carry-crank.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 360,
+   "h": 300
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "fairy-carry-crank",
+    "from": 0,
+    "to": 23,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "fairy/fairy-carry-crank",
+   "name": "Fairy carry crank",
+   "fps": 30,
+   "loop": true,
+   "frames": 24,
+   "frameSize": [
+    72,
+    60
+   ],
+   "pivot": [
+    36,
+    32
+   ],
+   "columns": 5
+  }
+ }
+}

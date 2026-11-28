@@ -1,0 +1,17 @@
+export const GATE = [120, 8];
+export const MURAL = [54, 1];
+export const SINGERS = { red: [66, 70], blue: [120, 86], green: [172, 62] };
+export const PLATE = [154, 30];
+export const BOULDER = [198, 46];
+export const POOL = { x: 190, z: 120, rx: 36, rz: 22 };
+export const NEST = [52, 141];
+export const PERCH = [40, 86, 24];
+export const LUMI = [120, 136];
+export const FALL = { x: 210, z0: 104, z1: 118, top: 50 };
+export const LEDGE = { x: 212, z0: 94, z1: 128, y0: 44, y1: 52 };
+export const ARCHES = [[54, 36, 42, 8], [84, 14, 26, 4], [166, 22, 32, 4], [204, 26, 38, 5]];
+export const TUNNEL = { x: 120, w: 34, h: 48 };
+export const PEBBLE_PATH = [[110, 118], [150, 96], [214, 74]];
+export const SEQ = ["blue", "red", "green", "blue"];
+export const VIEW = { pos: [120, 250, 400], look: [120, 20, 68] };
+export const SUN = { pos: [70, 320, 190], at: [120, 0, 70] };

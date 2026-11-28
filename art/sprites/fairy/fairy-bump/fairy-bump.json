@@ -1,0 +1,1227 @@
+{
+ "frames": [
+  {
+   "filename": "fairy-bump 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 1",
+   "frame": {
+    "x": 80,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 2",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 3",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 4",
+   "frame": {
+    "x": 320,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 5",
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 6",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 7",
+   "frame": {
+    "x": 0,
+    "y": 60,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 8",
+   "frame": {
+    "x": 80,
+    "y": 60,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 9",
+   "frame": {
+    "x": 160,
+    "y": 60,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 10",
+   "frame": {
+    "x": 240,
+    "y": 60,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 11",
+   "frame": {
+    "x": 320,
+    "y": 60,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 12",
+   "frame": {
+    "x": 400,
+    "y": 60,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 13",
+   "frame": {
+    "x": 480,
+    "y": 60,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 14",
+   "frame": {
+    "x": 0,
+    "y": 120,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 15",
+   "frame": {
+    "x": 80,
+    "y": 120,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 16",
+   "frame": {
+    "x": 160,
+    "y": 120,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 17",
+   "frame": {
+    "x": 240,
+    "y": 120,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 18",
+   "frame": {
+    "x": 320,
+    "y": 120,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 19",
+   "frame": {
+    "x": 400,
+    "y": 120,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 20",
+   "frame": {
+    "x": 480,
+    "y": 120,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 21",
+   "frame": {
+    "x": 0,
+    "y": 180,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 22",
+   "frame": {
+    "x": 80,
+    "y": 180,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 23",
+   "frame": {
+    "x": 160,
+    "y": 180,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 24",
+   "frame": {
+    "x": 240,
+    "y": 180,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 25",
+   "frame": {
+    "x": 320,
+    "y": 180,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 26",
+   "frame": {
+    "x": 400,
+    "y": 180,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 27",
+   "frame": {
+    "x": 480,
+    "y": 180,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 28",
+   "frame": {
+    "x": 0,
+    "y": 240,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 29",
+   "frame": {
+    "x": 80,
+    "y": 240,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 30",
+   "frame": {
+    "x": 160,
+    "y": 240,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 31",
+   "frame": {
+    "x": 240,
+    "y": 240,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 32",
+   "frame": {
+    "x": 320,
+    "y": 240,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 33",
+   "frame": {
+    "x": 400,
+    "y": 240,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 34",
+   "frame": {
+    "x": 480,
+    "y": 240,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 35",
+   "frame": {
+    "x": 0,
+    "y": 300,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 36",
+   "frame": {
+    "x": 80,
+    "y": 300,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 37",
+   "frame": {
+    "x": 160,
+    "y": 300,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 38",
+   "frame": {
+    "x": 240,
+    "y": 300,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 39",
+   "frame": {
+    "x": 320,
+    "y": 300,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 40",
+   "frame": {
+    "x": 400,
+    "y": 300,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 41",
+   "frame": {
+    "x": 480,
+    "y": 300,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 42",
+   "frame": {
+    "x": 0,
+    "y": 360,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 43",
+   "frame": {
+    "x": 80,
+    "y": 360,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 44",
+   "frame": {
+    "x": 160,
+    "y": 360,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 45",
+   "frame": {
+    "x": 240,
+    "y": 360,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 46",
+   "frame": {
+    "x": 320,
+    "y": 360,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 47",
+   "frame": {
+    "x": 400,
+    "y": 360,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 48",
+   "frame": {
+    "x": 480,
+    "y": 360,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 49",
+   "frame": {
+    "x": 0,
+    "y": 420,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 50",
+   "frame": {
+    "x": 80,
+    "y": 420,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 51",
+   "frame": {
+    "x": 160,
+    "y": 420,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 52",
+   "frame": {
+    "x": 240,
+    "y": 420,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-bump 53",
+   "frame": {
+    "x": 320,
+    "y": 420,
+    "w": 80,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 60
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "fairy-bump.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 560,
+   "h": 480
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "fairy-bump",
+    "from": 0,
+    "to": 53,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "fairy/fairy-bump",
+   "name": "Fairy bump",
+   "fps": 30,
+   "loop": true,
+   "frames": 54,
+   "frameSize": [
+    80,
+    60
+   ],
+   "pivot": [
+    44,
+    32
+   ],
+   "columns": 7
+  }
+ }
+}

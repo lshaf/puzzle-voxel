@@ -1,0 +1,70 @@
+const INTRO = ["r/2 Bb5/1 G5/1", "Ab5/2 C6/2", "Bb5/1 G5/1 Eb5/2", "F5/2 D5/1 Bb4/1"];
+
+const MELODY = [
+  "G5/1 Bb5/1 Eb6/1.5 D6/0.5",
+  "C6/1 Bb5/1 G5/2",
+  "Ab5/1 C6/1 Eb6/1 C6/1",
+  "D6/1.5 C6/0.5 Bb5/2",
+  "G5/1 Bb5/1 Eb6/1 F6/1",
+  "D6/2 Bb5/1 G5/1",
+  "C6/1.5 Bb5/0.5 Ab5/1 C6/1",
+  "Bb5/3 r/1",
+  "Eb5/1 Ab5/1 C6/2",
+  "D6/1 C6/1 Bb5/2",
+  "Bb5/1 D6/1 F6/1 D6/1",
+  "Eb6/2 C6/1 G5/1",
+  "Ab5/1 C6/1 F6/1.5 Eb6/0.5",
+  "D6/2 Bb5/2",
+  "Eb6/1 Bb5/1 G5/1 Bb5/1",
+  "B5/2 Ab5/1 Eb5/1",
+  "C6/1 Eb6/1 F6/1 Eb6/1",
+  "D6/1.5 Eb6/0.5 F6/2",
+  "Eb6/3 Bb5/1",
+  "G5/1 Ab5/1 Bb5/2",
+];
+
+const TWINKLE = ["r/3 Bb6/0.5 r/0.5", "r/4", "r/1.5 G6/0.5 r/2", "r/2.5 Eb6/0.5 F6/0.5 r/0.5"];
+
+export default {
+  id: "pohon-bintang",
+  title: "The Star Tree",
+  bpm: 84,
+  beatsPerBar: 4,
+  level: 1.15,
+  key: "Eb",
+  scale: "major",
+  introBars: 4,
+  voices: {
+    starBell: { preset: "fmBell", fm: { ratio: 3.5, index: 0.55, decay: 0.45 }, partials: [[2, 0.12, 0.4]], decay: 1.4, release: 0.6 },
+  },
+  chords: {
+    Eb: "Eb3 G3 Bb3 Eb4",
+    Cm7: "C3 G3 Bb3 Eb4",
+    Ab: "Ab2 Eb3 Ab3 C4",
+    Bb: "Bb2 F3 Bb3 D4",
+    Gm7: "G2 D3 F3 Bb3",
+    Fm7: "F3 Ab3 C4 Eb4",
+    Bb11: "Bb2 Ab3 C4 Eb4",
+    Abm: "Ab2 Eb3 Ab3 B3",
+  },
+  progression: [
+    "Eb", "Ab", "Eb", "Bb11",
+    "Eb", "Cm7", "Ab", "Bb", "Eb", "Gm7", "Ab", "Bb11",
+    "Ab", "Bb", "Gm7", "Cm7", "Fm7", "Bb", "Eb", "Abm",
+    "Ab", "Bb", "Eb", "Bb11",
+  ],
+  echo: { beats: 0.75, feedback: 0.3, tone: 2400 },
+  reverb: { seconds: 3.2, decay: 2.6, tone: 3600 },
+  parts: [
+    { name: "pad", voice: "warmPad", pattern: "*/4", per: "chord", level: 0.045, reverb: 0.45, tone: { freq: 1000, q: 0.5, sway: { rate: 0.06, depth: 250 } } },
+    { name: "bass", voice: "roundBass", octave: -1, pattern: "0/3 2/1@0.7", gate: 0.95, level: 0.08, bars: [4, 24] },
+    { name: "harp", voice: "harp", pattern: ["0/0.5 2/0.5 4/0.5 2/0.5 3/0.5 5/0.5 7/0.5 5/0.5", "4/0.5 3/0.5 2/0.5 1/0.5 2/0.5 4/0.5 6/0.5 4/0.5"], level: 0.045, echo: 0.25, reverb: 0.45, pan: -0.3 },
+    { name: "intro-bells", voice: "starBell", notes: INTRO, bars: [0, 4], level: 0.1, echo: 0.4, reverb: 0.5, pan: 0.1 },
+    { name: "lead", voice: "starBell", notes: MELODY, bars: [4, 24], level: 0.14, echo: 0.25, reverb: 0.4, pan: 0.1 },
+    { name: "choir", voice: { preset: "choir", octave: -1 }, notes: MELODY.slice(8), bars: [12, 24], level: 0.07, reverb: 0.55, pan: -0.1 },
+    { name: "twinkle", voice: "celesta", notes: TWINKLE, bars: [12, 24], level: 0.03, echo: 0.6, reverb: 0.5, pan: 0.4 },
+    { name: "kick", hits: "kick/2@0.65 kick/1.5@0.45 kick/0.5@0.35", bars: [4, 24], level: 0.11 },
+    { name: "brush", hits: "r/1 brush/1@0.55 r/1 brush/0.5@0.55 brush/0.5@0.3", bars: [12, 24], level: 0.12, pan: 0.2 },
+  ],
+  jingle: { voice: "starBell", level: 0.22 },
+};

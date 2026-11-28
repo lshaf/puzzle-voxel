@@ -1,0 +1,52 @@
+const MELODY = [
+  "C#5/1 E5/1 A5/1.5 G#5/0.5",
+  "G#5/1 E5/1 B4/2",
+  "A4/1 C#5/1 F#5/1.5 E5/0.5",
+  "E5/2 r/1 B4/1",
+  "C#5/1 E5/1 A5/2",
+  "C#6/1.5 B5/0.5 A5/1 F#5/1",
+  "D5/1 F#5/1 A5/1 F#5/1",
+  "E5/3 r/1",
+  "A5/1 C#6/1 B5/1 A5/1",
+  "G#5/1.5 E5/0.5 B4/2",
+  "F#5/1 A5/1 C#6/1 A5/1",
+  "E5/1 C#5/1 E5/2",
+  "D5/1 F#5/1 B5/1.5 A5/0.5",
+  "G#5/1 E5/1 C#5/2",
+  "F#5/1 E5/1 D5/1 C#5/1",
+  "B4/2 G#4/1 B4/1",
+];
+
+const HUM = ["A4/4", "G#4/4", "A4/4", "B4/4", "C#5/4", "B4/4", "A4/4", "G#4/4"];
+
+export default {
+  id: "menu-theme",
+  title: "Fairy Title Theme",
+  bpm: 80,
+  beatsPerBar: 4,
+  swing: 0.08,
+  level: 1.25,
+  key: "A",
+  scale: "major",
+  chords: {
+    A: "A3 C#4 E4",
+    "C#m7": "C#3 G#3 B3 E4",
+    Dmaj7: "D3 A3 C#4 F#4",
+    Esus: "E3 A3 B3",
+    E: "E3 G#3 B3",
+    "F#m": "F#3 A3 C#4",
+    Bm7: "B2 F#3 A3 D4",
+  },
+  progression: ["A", "C#m7", "Dmaj7", "Esus E", "A", "F#m", "Bm7", "Esus", "F#m", "C#m7", "Dmaj7", "A", "Bm7", "C#m7", "Dmaj7", "Esus E"],
+  echo: { beats: 1.5, feedback: 0.3, tone: 2400 },
+  reverb: { seconds: 2.8, decay: 2.8, tone: 3400 },
+  parts: [
+    { name: "pad", voice: "softPad", pattern: "*/4", per: "chord", level: 0.05, reverb: 0.4, tone: { freq: 1000, q: 0.5, sway: { rate: 0.06, depth: 200 } } },
+    { name: "bass", voice: "softBass", octave: -1, pattern: "0/2 2/1.5 0/0.5@0.6", gate: 0.9, level: 0.16 },
+    { name: "lead", voice: "harp", notes: MELODY, level: 0.16, echo: 0.3, reverb: 0.35, pan: 0.1 },
+    { name: "hum", voice: { preset: "flute", attack: 0.3, noise: null }, notes: HUM, bars: [8, 16], level: 0.05, reverb: 0.4, pan: -0.2 },
+    { name: "sparkle", voice: "celesta", notes: ["r/4", "r/2.5 E6/0.5 r/1", "r/4", "r/3 C#6/0.5 r/0.5"], level: 0.03, echo: 0.6, reverb: 0.4, pan: 0.4 },
+    { name: "brush", hits: "r/1 brush/1@0.4 r/1 brush/1@0.45", level: 0.1, pan: -0.15 },
+  ],
+  jingle: { voice: "harp", level: 0.22 },
+};

@@ -1,0 +1,303 @@
+{
+ "frames": [
+  {
+   "filename": "mouse-walk-front 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "mouse-walk-front 1",
+   "frame": {
+    "x": 56,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "mouse-walk-front 2",
+   "frame": {
+    "x": 112,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "mouse-walk-front 3",
+   "frame": {
+    "x": 0,
+    "y": 32,
+    "w": 56,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "mouse-walk-front 4",
+   "frame": {
+    "x": 56,
+    "y": 32,
+    "w": 56,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "mouse-walk-front 5",
+   "frame": {
+    "x": 112,
+    "y": 32,
+    "w": 56,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "mouse-walk-front 6",
+   "frame": {
+    "x": 0,
+    "y": 64,
+    "w": 56,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "mouse-walk-front 7",
+   "frame": {
+    "x": 56,
+    "y": 64,
+    "w": 56,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "mouse-walk-front 8",
+   "frame": {
+    "x": 112,
+    "y": 64,
+    "w": 56,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "mouse-walk-front 9",
+   "frame": {
+    "x": 0,
+    "y": 96,
+    "w": 56,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "mouse-walk-front 10",
+   "frame": {
+    "x": 56,
+    "y": 96,
+    "w": 56,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "mouse-walk-front 11",
+   "frame": {
+    "x": 112,
+    "y": 96,
+    "w": 56,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 32
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "mouse-walk-front.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 168,
+   "h": 128
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "mouse-walk-front",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "cast/mouse-walk-front",
+   "name": "Mouse walk front",
+   "fps": 30,
+   "loop": true,
+   "frames": 12,
+   "frameSize": [
+    56,
+    32
+   ],
+   "pivot": [
+    28,
+    26
+   ],
+   "columns": 3
+  }
+ }
+}

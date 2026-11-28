@@ -1,0 +1,1095 @@
+{
+ "frames": [
+  {
+   "filename": "fairy-cheer 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 1",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 2",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 3",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 4",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 5",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 6",
+   "frame": {
+    "x": 576,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 7",
+   "frame": {
+    "x": 0,
+    "y": 88,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 8",
+   "frame": {
+    "x": 96,
+    "y": 88,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 9",
+   "frame": {
+    "x": 192,
+    "y": 88,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 10",
+   "frame": {
+    "x": 288,
+    "y": 88,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 11",
+   "frame": {
+    "x": 384,
+    "y": 88,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 12",
+   "frame": {
+    "x": 480,
+    "y": 88,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 13",
+   "frame": {
+    "x": 576,
+    "y": 88,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 14",
+   "frame": {
+    "x": 0,
+    "y": 176,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 15",
+   "frame": {
+    "x": 96,
+    "y": 176,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 16",
+   "frame": {
+    "x": 192,
+    "y": 176,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 17",
+   "frame": {
+    "x": 288,
+    "y": 176,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 18",
+   "frame": {
+    "x": 384,
+    "y": 176,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 19",
+   "frame": {
+    "x": 480,
+    "y": 176,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 20",
+   "frame": {
+    "x": 576,
+    "y": 176,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 21",
+   "frame": {
+    "x": 0,
+    "y": 264,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 22",
+   "frame": {
+    "x": 96,
+    "y": 264,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 23",
+   "frame": {
+    "x": 192,
+    "y": 264,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 24",
+   "frame": {
+    "x": 288,
+    "y": 264,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 25",
+   "frame": {
+    "x": 384,
+    "y": 264,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 26",
+   "frame": {
+    "x": 480,
+    "y": 264,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 27",
+   "frame": {
+    "x": 576,
+    "y": 264,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 28",
+   "frame": {
+    "x": 0,
+    "y": 352,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 29",
+   "frame": {
+    "x": 96,
+    "y": 352,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 30",
+   "frame": {
+    "x": 192,
+    "y": 352,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 31",
+   "frame": {
+    "x": 288,
+    "y": 352,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 32",
+   "frame": {
+    "x": 384,
+    "y": 352,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 33",
+   "frame": {
+    "x": 480,
+    "y": 352,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 34",
+   "frame": {
+    "x": 576,
+    "y": 352,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 35",
+   "frame": {
+    "x": 0,
+    "y": 440,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 36",
+   "frame": {
+    "x": 96,
+    "y": 440,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 37",
+   "frame": {
+    "x": 192,
+    "y": 440,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 38",
+   "frame": {
+    "x": 288,
+    "y": 440,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 39",
+   "frame": {
+    "x": 384,
+    "y": 440,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 40",
+   "frame": {
+    "x": 480,
+    "y": 440,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 41",
+   "frame": {
+    "x": 576,
+    "y": 440,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 42",
+   "frame": {
+    "x": 0,
+    "y": 528,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 43",
+   "frame": {
+    "x": 96,
+    "y": 528,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 44",
+   "frame": {
+    "x": 192,
+    "y": 528,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 45",
+   "frame": {
+    "x": 288,
+    "y": 528,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 46",
+   "frame": {
+    "x": 384,
+    "y": 528,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  },
+  {
+   "filename": "fairy-cheer 47",
+   "frame": {
+    "x": 480,
+    "y": 528,
+    "w": 96,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 88
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "fairy-cheer.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 672,
+   "h": 616
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "fairy-cheer",
+    "from": 0,
+    "to": 47,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "fairy/fairy-cheer",
+   "name": "Fairy cheer",
+   "fps": 30,
+   "loop": true,
+   "frames": 48,
+   "frameSize": [
+    96,
+    88
+   ],
+   "pivot": [
+    48,
+    52
+   ],
+   "columns": 7
+  }
+ }
+}

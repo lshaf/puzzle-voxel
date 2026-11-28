@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumi · Bengkel Mainan</title>
+<style>
+:root { --bg: #0c0910; --panel: #1a1426; --line: #3d2b4a; --fg: #f2dfbc; --muted: #a596b5; --mint: #4fd6c8; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { height: 100%; margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.4 ui-monospace, Menlo, Consolas, monospace; overflow: hidden; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center; }
+canvas { image-rendering: pixelated; image-rendering: crisp-edges; display: block; cursor: pointer; touch-action: none; }
+#hud { position: fixed; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; gap: 6px; padding: 6px; background: var(--panel); border: 2px solid var(--line); border-radius: 6px; }
+#hud button { font: inherit; font-weight: 700; color: var(--fg); background: #2b1d3a; border: 2px solid var(--line); border-radius: 4px; padding: 8px 12px; min-width: 64px; cursor: pointer; }
+#hud button[aria-pressed="true"] { background: var(--mint); color: #0f3b4a; border-color: #a8fff0; }
+#hud button:focus-visible { outline: 2px solid var(--mint); outline-offset: 2px; }
+#say { position: fixed; top: max(12px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); width: min(560px, calc(100% - 24px)); display: flex; gap: 12px; align-items: flex-start; background: var(--panel); border: 2px solid var(--line); border-radius: 6px; padding: 10px 14px; box-shadow: 0 4px 0 #0008; }
+#say b { color: #ffd27a; flex: none; padding-top: 1px; }
+#say p { margin: 0; font-size: 15px; line-height: 1.45; }
+#marker { position: fixed; width: 34px; height: 34px; margin: -17px 0 0 -17px; border: 3px solid #ffd27a; border-radius: 50%; pointer-events: none; animation: pulse 0.9s ease-in-out infinite; box-shadow: 0 0 12px #ffd27a; }
+@keyframes pulse { 0%, 100% { transform: scale(0.8); opacity: 1; } 50% { transform: scale(1.25); opacity: 0.55; } }
+@media (prefers-reduced-motion: reduce) { #marker { animation: none; } }
+#hud .hint { background: #4a3a1a; border-color: #b07a2a; color: #ffd27a; }
+#hud .glow { background: #1f3550; border-color: #5f8fb8; color: #e0f4ff; }
+#hud .glow[aria-pressed="true"] { background: #ffd27a; color: #3b2418; border-color: #fff6d6; }
+#hud .small { min-width: 0; background: #1a1426; }
+#hud .small[aria-pressed="false"] { opacity: 0.55; text-decoration: line-through; }
+#hud { flex-wrap: wrap; justify-content: center; max-width: calc(100% - 16px); }
+#win .row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+#win .ghost { background: #2b1d3a; color: var(--fg); border-color: var(--line); }
+#picker { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(12, 9, 16, 0.6); }
+#picker > div { background: var(--panel); border: 3px solid var(--line); border-radius: 8px; padding: 18px 22px; display: grid; gap: 12px; min-width: min(360px, calc(100% - 32px)); }
+#picker h2 { margin: 0; font-size: 20px; color: var(--mint); }
+#picker ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+#picker button { width: 100%; text-align: left; font: inherit; font-weight: 700; color: var(--fg); background: #2b1d3a; border: 2px solid var(--line); border-radius: 4px; padding: 10px 12px; cursor: pointer; }
+#picker button:hover, #picker button:focus-visible { border-color: var(--mint); outline: none; }
+#win { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(12, 9, 16, 0.55); }
+#win div { background: var(--panel); border: 3px solid var(--mint); border-radius: 8px; padding: 22px 28px; text-align: center; display: grid; gap: 12px; max-width: calc(100% - 32px); }
+#win h1 { margin: 0; font-size: 26px; color: var(--mint); }
+#win p { margin: 0; color: var(--muted); }
+#win button { font: inherit; font-weight: 700; justify-self: center; color: #0f3b4a; background: var(--mint); border: 2px solid #a8fff0; border-radius: 4px; padding: 10px 18px; cursor: pointer; }
+@media (max-width: 520px) { #hud button { min-width: 0; padding: 8px 8px; } #say p { font-size: 13px; } }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="say" hidden><b>Tock</b><p></p></div>
+<div id="marker" hidden></div>
+<div id="win" hidden><div><h1>Misi Selesai!</h1><p></p><span class="row"><button id="again" class="ghost">Main Lagi</button><button id="next">Misi Berikutnya</button></span></div></div>
+<div id="picker" hidden><div><h2>Pilih Misi</h2><ol></ol></div></div>
+<nav id="hud" aria-label="Arah kamera">
+  <button data-view="left">Kiri</button>
+  <button data-view="front" aria-pressed="true">Depan</button>
+  <button data-view="right">Kanan</button>
+  <button data-view="back">Belakang</button>
+  <button id="glow" class="glow" aria-pressed="false">Cahaya</button>
+  <button id="hint" class="hint">Petunjuk</button>
+  <button id="sound" class="small" aria-pressed="true">Musik</button>
+  <button id="missions" class="small">Misi</button>
+</nav>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
