@@ -19,6 +19,12 @@ export function createInput() {
   window.addEventListener("keyup", (e) => keys.delete(e.key.toLowerCase()));
   window.addEventListener("blur", () => keys.clear());
 
+  window.addEventListener("pointerdown", (e) => {
+    if (e.pointerType !== "touch" || document.documentElement.classList.contains("touch-ui")) return;
+    document.documentElement.classList.add("touch-ui");
+    window.dispatchEvent(new Event("resize"));
+  }, true);
+
   const pad = document.getElementById("pad");
   const knob = pad?.querySelector("i");
   let padId = null;

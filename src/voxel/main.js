@@ -43,11 +43,40 @@ camera.position.set(...(view.pos ?? [120, 250, 400]));
 const LOOK = new THREE.Vector3(...(view.look ?? [120, 18, 66]));
 camera.lookAt(LOOK);
 const camOffset = camera.position.clone().sub(LOOK);
+const BASE = LOOK.clone();
 const pan = view.pan ?? null;
 const camTarget = LOOK.clone();
+const frameBox = { cx: 0, cz: 0, x0: 0, x1: 0, z0: 0, z1: 0 };
+const EDGE = 20, FOV = 33, PX = 3.6;
+function fitCamera(w, h) {
+  const d = camOffset.length(), aspect = w / h, s0 = 2 * d * Math.tan((FOV * Math.PI) / 360);
+  const short = Math.min(w, h) / PX, span = Math.min(s0, aspect < 1 ? short / aspect : short);
+  camera.aspect = aspect;
+  camera.fov = (2 * Math.atan(span / (2 * d)) * 180) / Math.PI;
+  camera.updateProjectionMatrix();
+  const top = document.getElementById("top").getBoundingClientRect().bottom;
+  const bar = document.getElementById("skills-wrap").getBoundingClientRect().top;
+  const ny0 = 1 - (2 * Math.min(top, h * 0.4)) / h, ny1 = 1 - (2 * Math.max(bar, h * 0.6)) / h;
+  const saved = camera.position.clone();
+  camera.position.copy(BASE).add(camOffset);
+  camera.updateMatrixWorld();
+  const hit = (nx, ny) => {
+    const p = new THREE.Vector3(nx, ny, 0.5).unproject(camera).sub(camera.position);
+    return camera.position.clone().addScaledVector(p, (H.lumi - camera.position.y) / Math.min(p.y, -1e-4));
+  };
+  const mid = (ny0 + ny1) / 2, c = hit(0, mid);
+  Object.assign(frameBox, { cx: c.x, cz: c.z, x0: hit(-1, ny1).x, x1: hit(1, ny1).x, z0: hit(0, ny0).z, z1: hit(0, ny1).z });
+  camera.position.copy(saved);
+  camera.updateMatrixWorld();
+}
 function followCamera(dt, snap) {
-  if (!pan) return;
-  camTarget.set(Math.min(pan.x1, Math.max(pan.x0, lumi.x)), LOOK.y, Math.min(pan.z1, Math.max(pan.z0, lumi.y)));
+  const b = lumi.bounds, f = frameBox;
+  const lo = (edge, view, p) => Math.min(p ?? Infinity, Math.min(0, edge - EDGE - view));
+  const hi = (edge, view, p) => Math.max(p ?? -Infinity, Math.max(0, edge + EDGE - view));
+  const x = BASE.x + lumi.x - f.cx, z = BASE.z + lumi.y - f.cz;
+  const xa = BASE.x + lo(b.x0, f.x0, pan && pan.x0 - BASE.x), xb = BASE.x + hi(b.x1, f.x1, pan && pan.x1 - BASE.x);
+  const za = BASE.z + lo(b.y0, f.z0, pan && pan.z0 - BASE.z), zb = BASE.z + hi(b.y1, f.z1, pan && pan.z1 - BASE.z);
+  camTarget.set(Math.min(xb, Math.max(xa, x)), BASE.y, Math.min(zb, Math.max(za, z)));
   if (snap) LOOK.copy(camTarget);
   else LOOK.lerp(camTarget, Math.min(1, dt * 2.6));
   camera.position.copy(LOOK).add(camOffset);
@@ -79,7 +108,6 @@ lumi.small = false;
 const lumiM = new LumiModel(lumi), pebbleM = new PebbleModel(pebble), tockM = new OwlModel(tock), catM = new CatModel(biscuit);
 for (const m of [lumiM, pebbleM, tockM, catM]) scene.add(m.root);
 const lumiBase = lumiM.root.scale.x;
-followCamera(0, true);
 let lumiScale = 1;
 pebbleM.root.visible = !!cast.pebble;
 catM.root.visible = !!cast.biscuit;
@@ -145,12 +173,14 @@ function resize() {
   composer.setPixelRatio(pr);
   renderer.setSize(w, h);
   composer.setSize(w, h);
-  camera.aspect = w / h;
-  camera.fov = w / h < 1.4 ? 46 : 33;
-  camera.updateProjectionMatrix();
 }
-resize();
-window.addEventListener("resize", resize);
+function layout() {
+  resize();
+  fitCamera(stage.clientWidth, stage.clientHeight);
+  followCamera(0, true);
+}
+layout();
+window.addEventListener("resize", layout);
 
 const mission = createMission({ world, lumi, pebble, tock, biscuit, vfx: fx, ui, music, confetti: level.confetti }, level.mission, meta);
 mission.start();
