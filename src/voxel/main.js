@@ -114,7 +114,7 @@ const skillIds = level.skills ?? ["glow"];
 const ui = createUi({ toClient: project }, LEVELS, {
   current: idx,
   skills: skillIds,
-  icons: renderIcons(["owl", "menu", "star", "hand", "lock", ...Object.values(SKILLS).map((s) => s.icon), ...LEVELS.map((l) => l.theme?.glyph).filter(Boolean)]),
+  icons: renderIcons(["owl", "menu", "scroll", "star", "hand", "lock", ...Object.values(SKILLS).map((s) => s.icon), ...LEVELS.map((l) => l.theme?.glyph).filter(Boolean)]),
   musicOn,
   onSkill: (id) => useSkill(id),
   onAction: () => doAction(),

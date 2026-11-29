@@ -21,7 +21,8 @@ export function createUi(screen, levels, { current = 0, skills = ["glow"], onSki
   const icon = (name, size) => (icons[name] ? `<img class="vox" src="${icons[name]}" width="${size}" height="${size}" alt="" draggable="false">` : glyph(name, size));
   const $ = (id) => document.getElementById(id);
   const bubble = $("say"), text = bubble.querySelector("p"), mark = $("marker");
-  const menu = $("menu-dialog"), map = $("map-dialog"), winD = $("win-dialog");
+  const menu = $("menu-dialog"), map = $("map-dialog"), winD = $("win-dialog"), logD = $("log-dialog");
+  const history = [];
   const done = loadDone();
   const level = levels[current];
   let timer = 0;
@@ -33,6 +34,7 @@ export function createUi(screen, levels, { current = 0, skills = ["glow"], onSki
   $("say-face").innerHTML = icon("owl", 44);
   $("hint").innerHTML = icon("owl", 40) + `<span class="sr">Petunjuk dari Tock</span>`;
   $("menu").innerHTML = icon("menu", 30) + `<span class="sr">Menu</span>`;
+  $("log").innerHTML = icon("scroll", 34) + `<span class="sr">Catatan percakapan</span>`;
   $("medal").innerHTML = icon("star", 84);
   setTimeout(() => $("tips").classList.add("fade"), 14000);
 
@@ -102,7 +104,7 @@ export function createUi(screen, levels, { current = 0, skills = ["glow"], onSki
   }
 
   function open(d) {
-    for (const x of [menu, map, winD]) if (x !== d && x.open) x.close();
+    for (const x of [menu, map, winD, logD]) if (x !== d && x.open) x.close();
     if (!d.open) d.showModal();
   }
 
@@ -138,6 +140,31 @@ export function createUi(screen, levels, { current = 0, skills = ["glow"], onSki
   });
 
   $("menu").addEventListener("click", () => open(menu));
+  const logList = logD.querySelector(".log-list");
+  function openLog() {
+    logList.innerHTML = "";
+    for (const line of history) {
+      const li = document.createElement("li");
+      li.innerHTML = `<span class="who">Tock</span><p></p>`;
+      li.querySelector("p").textContent = line;
+      logList.append(li);
+    }
+    logD.querySelector(".log-empty").hidden = history.length > 0;
+    open(logD);
+    logList.scrollTop = logList.scrollHeight;
+  }
+  $("log").addEventListener("click", openLog);
+  $("open-log").addEventListener("click", openLog);
+  logD.addEventListener("click", (e) => {
+    if (e.target === logD || e.target.closest("[data-close]")) logD.close();
+  });
+  window.addEventListener("keydown", (e) => {
+    if ((e.key === "l" || e.key === "L") && !e.repeat && !menu.open && !map.open && !winD.open) {
+      e.preventDefault();
+      if (logD.open) logD.close();
+      else openLog();
+    }
+  });
   $("resume").addEventListener("click", () => menu.close());
   $("open-map").addEventListener("click", () => {
     renderMap();
@@ -153,13 +180,13 @@ export function createUi(screen, levels, { current = 0, skills = ["glow"], onSki
   });
   menu.addEventListener("click", (e) => e.target === menu && menu.close());
   window.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && !menu.open && !map.open && !winD.open) {
+    if (e.key === "Escape" && !menu.open && !map.open && !winD.open && !logD.open) {
       e.preventDefault();
       open(menu);
     }
   });
 
-  document.addEventListener("click", (e) => e.target.closest?.("#skills button, #hint")?.blur());
+  document.addEventListener("click", (e) => e.target.closest?.("#skills button, #hint, #log")?.blur());
 
   function place(x, y) {
     if (!showMarker) return;
@@ -169,6 +196,11 @@ export function createUi(screen, levels, { current = 0, skills = ["glow"], onSki
   }
 
   function say(msg, seconds = 7) {
+    if (history[history.length - 1] !== msg) {
+      history.push(msg);
+      if (history.length > 80) history.shift();
+    }
+    seconds = Math.max(seconds, 2.5 + msg.split(/\s+/).length * 0.42);
     text.textContent = msg;
     bubble.hidden = false;
     bubble.classList.remove("pop");
@@ -194,7 +226,7 @@ export function createUi(screen, levels, { current = 0, skills = ["glow"], onSki
   return {
     say,
     get paused() {
-      return menu.open || map.open || winD.open;
+      return menu.open || map.open || winD.open || logD.open;
     },
     get glowButton() {
       return slots.glow ?? bar;

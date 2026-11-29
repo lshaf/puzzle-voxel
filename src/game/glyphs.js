@@ -32,6 +32,22 @@ export const ART = {
     rows: ["########", "########", "........", "########", "########", "........", "########", "########"],
     pal: { "#": "#fff3dc" },
   },
+  scroll: {
+    rows: [
+      ".bbbbbbbb..",
+      "bBccccccBb.",
+      ".bcwwwwwcb.",
+      ".bcccccccb.",
+      ".bcwwwwccb.",
+      ".bcccccccb.",
+      ".bcwwwwwcb.",
+      ".bcccccccb.",
+      ".bcwwwcccb.",
+      ".bBccccccBb",
+      "..bbbbbbbb.",
+    ],
+    pal: { b: "#9a6a3a", B: "#c08a4a", c: "#fff0cc", w: "#7a6a8a" },
+  },
   lock: {
     rows: ["..####..", ".#....#.", ".#....#.", "########", "###..###", "###..###", "########"],
     pal: { "#": "#8c7aa8" },

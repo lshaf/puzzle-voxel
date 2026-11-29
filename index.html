@@ -123,6 +123,14 @@ dialog[open] .panel-wrap { animation: rise 0.22s cubic-bezier(0.2, 0.8, 0.3, 1);
 .isle:focus-visible { filter: brightness(1.15) drop-shadow(0 0 0 var(--mint)); outline: 4px solid var(--mint); outline-offset: 2px; }
 .close { --n: 4px; position: absolute; top: -18px; right: -18px; z-index: 2; width: 42px; height: 44px; padding: 0 0 5px; font-size: 22px; font-weight: 900; line-height: 1; }
 
+#log { --face: #3a5a7a; --side: #1a2a3c; }
+#log-dialog .panel { width: min(620px, calc(100vw - 28px)); padding: 46px 18px 20px; }
+.log-list { list-style: none; margin: 0; padding: 8px 6px; display: grid; gap: 10px; max-height: calc(100dvh - 190px); overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; scrollbar-width: thin; scrollbar-color: var(--accent) transparent; user-select: text; -webkit-user-select: text; }
+.log-list li { display: flex; gap: 12px; align-items: flex-start; padding: 10px 12px 12px; background: rgba(0, 0, 0, 0.22); --n: 6px; clip-path: polygon(0 var(--n), var(--n) var(--n), var(--n) 0, calc(100% - var(--n)) 0, calc(100% - var(--n)) var(--n), 100% var(--n), 100% calc(100% - var(--n)), calc(100% - var(--n)) calc(100% - var(--n)), calc(100% - var(--n)) 100%, var(--n) 100%, var(--n) calc(100% - var(--n)), 0 calc(100% - var(--n))); }
+.log-list li:last-child { background: rgba(255, 210, 122, 0.12); }
+.log-list .who { flex: none; color: var(--gold); font-size: 13px; font-weight: 900; padding-top: 2px; min-width: 3.2em; }
+.log-list p { margin: 0; font-size: 15px; line-height: 1.5; max-width: 62ch; }
+.log-empty { margin: 8px 6px; color: var(--muted); }
 #win-dialog .panel { text-align: center; width: min(430px, calc(100vw - 28px)); padding-top: 76px; }
 .medal { --face: #3a2760; --side: #1a1030; --depth: 9px; --n: 12px; position: absolute; top: 0; left: 50%; z-index: 1; width: 116px; height: 120px; margin: -60px 0 0 -58px; display: grid; place-items: center; padding-bottom: 8px; box-shadow: inset 0 0 0 5px var(--gold), inset 0 -14px 0 var(--side); }
 .medal-glow { position: absolute; top: 0; left: 50%; width: 180px; height: 180px; margin: -90px 0 0 -90px; background: radial-gradient(circle, rgba(255, 210, 122, 0.55), transparent 65%); pointer-events: none; }
@@ -150,6 +158,7 @@ dialog[open] .panel-wrap { animation: rise 0.22s cubic-bezier(0.2, 0.8, 0.3, 1);
 <header id="top">
   <div class="lift"><div class="chip slab"><span class="num cube" id="level-num">1</span><span id="level-glyph"></span><span class="name" id="level-name"></span></div></div>
   <div class="top-actions">
+    <div class="lift"><button id="log" class="cube" title="Catatan percakapan (L)"></button></div>
     <div class="lift"><button id="hint" class="cube" title="Tanya Tock"></button></div>
     <div class="lift"><button id="menu" class="cube" title="Menu (Esc)"></button></div>
   </div>
@@ -172,6 +181,7 @@ dialog[open] .panel-wrap { animation: rise 0.22s cubic-bezier(0.2, 0.8, 0.3, 1);
       <div class="stack">
         <button id="resume" class="cube primary">Lanjut main</button>
         <button id="open-map" class="cube">Peta petualangan</button>
+        <button id="open-log" class="cube">Catatan percakapan</button>
         <button id="restart" class="cube">Ulangi misi</button>
         <button id="music-toggle" class="cube" aria-pressed="true">Musik <b>Nyala</b></button>
         <button id="marker-toggle" class="cube" aria-pressed="false">Penanda lokasi <b>Mati</b></button>
@@ -180,9 +190,21 @@ dialog[open] .panel-wrap { animation: rise 0.22s cubic-bezier(0.2, 0.8, 0.3, 1);
           <kbd class="k">←</kbd><kbd class="k">↑</kbd><kbd class="k">→</kbd><kbd class="k">↓</kbd> terbangkan Lumi<br>
           <kbd class="k">Spasi</kbd> Aksi di dekat benda yang bersinar emas<br>
           <kbd class="k">1</kbd>–<kbd class="k">6</kbd> pakai keahlian (Cahaya, Tiup, ...)<br>
+          <kbd class="k">L</kbd> baca lagi kata-kata Tock<br>
           Bingung? Tanya Tock si burung hantu.
         </div>
       </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="log-dialog" aria-labelledby="log-title">
+  <div class="panel-wrap">
+    <h2 class="ribbon cube" id="log-title">Catatan percakapan</h2>
+    <button class="close cube" data-close aria-label="Tutup">×</button>
+    <div class="panel slab">
+      <ol class="log-list"></ol>
+      <p class="log-empty">Belum ada percakapan.</p>
     </div>
   </div>
 </dialog>
