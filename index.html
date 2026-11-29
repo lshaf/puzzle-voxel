@@ -91,6 +91,7 @@ kbd.k { font-size: 12px; margin-right: 4px; vertical-align: 1px; }
 #pad i { position: absolute; left: 50%; top: 50%; width: 58px; height: 58px; margin: -29px 0 0 -29px; }
 #act { position: fixed; right: max(18px, env(safe-area-inset-right)); bottom: max(34px, env(safe-area-inset-bottom)); width: 104px; height: 104px; --n: 10px; font-weight: 900; font-size: 20px; color: #0f3b3a; --face: var(--mint); --side: var(--mint-lo); z-index: 2; }
 
+dialog:focus { outline: none; }
 dialog { border: 0; padding: 0; background: transparent; color: var(--cream); max-width: calc(100% - 28px); overflow: visible; }
 dialog::backdrop { background: var(--grid), radial-gradient(circle at 50% 40%, rgba(29, 19, 48, 0.55), rgba(10, 5, 20, 0.9)); }
 dialog[open] .panel-wrap { animation: rise 0.22s cubic-bezier(0.2, 0.8, 0.3, 1); }
@@ -174,7 +175,7 @@ dialog[open] .panel-wrap { animation: rise 0.22s cubic-bezier(0.2, 0.8, 0.3, 1);
 <div id="pad" class="touch slab" aria-label="Gerakkan Lumi"><i class="cube"></i></div>
 <button id="act" class="touch cube" aria-label="Aksi">Aksi</button>
 
-<dialog id="menu-dialog" aria-labelledby="menu-title">
+<dialog id="menu-dialog" tabindex="-1" aria-labelledby="menu-title">
   <div class="panel-wrap">
     <h2 class="ribbon cube" id="menu-title">Istirahat dulu</h2>
     <div class="panel slab">
@@ -198,7 +199,7 @@ dialog[open] .panel-wrap { animation: rise 0.22s cubic-bezier(0.2, 0.8, 0.3, 1);
   </div>
 </dialog>
 
-<dialog id="log-dialog" aria-labelledby="log-title">
+<dialog id="log-dialog" tabindex="-1" aria-labelledby="log-title">
   <div class="panel-wrap">
     <h2 class="ribbon cube" id="log-title">Catatan percakapan</h2>
     <button class="close cube" data-close aria-label="Tutup">×</button>
@@ -209,7 +210,7 @@ dialog[open] .panel-wrap { animation: rise 0.22s cubic-bezier(0.2, 0.8, 0.3, 1);
   </div>
 </dialog>
 
-<dialog id="map-dialog" aria-labelledby="map-title">
+<dialog id="map-dialog" tabindex="-1" aria-labelledby="map-title">
   <div class="panel-wrap">
     <h2 class="ribbon cube" id="map-title">Peta petualangan</h2>
     <button class="close cube" data-close aria-label="Tutup">×</button>
@@ -219,7 +220,7 @@ dialog[open] .panel-wrap { animation: rise 0.22s cubic-bezier(0.2, 0.8, 0.3, 1);
   </div>
 </dialog>
 
-<dialog id="win-dialog" aria-labelledby="win-title">
+<dialog id="win-dialog" tabindex="-1" aria-labelledby="win-title">
   <div class="panel-wrap">
     <div class="medal-glow"></div>
     <div class="medal cube" id="medal"></div>

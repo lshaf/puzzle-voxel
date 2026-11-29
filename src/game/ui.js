@@ -103,9 +103,19 @@ export function createUi(screen, levels, { current = 0, skills = ["glow"], onSki
     location.reload();
   }
 
+  let byPointer = true;
+  window.addEventListener("pointerdown", () => (byPointer = true), true);
+  window.addEventListener("keydown", (e) => {
+    if (e.key === "Tab") byPointer = false;
+  }, true);
+  document.addEventListener("mousedown", (e) => {
+    if (e.target.closest?.("button")) e.preventDefault();
+  });
+
   function open(d) {
     for (const x of [menu, map, winD, logD]) if (x !== d && x.open) x.close();
     if (!d.open) d.showModal();
+    if (byPointer) d.focus({ preventScroll: true });
   }
 
   const markerBtn = $("marker-toggle");
@@ -186,7 +196,6 @@ export function createUi(screen, levels, { current = 0, skills = ["glow"], onSki
     }
   });
 
-  document.addEventListener("click", (e) => e.target.closest?.("#skills button, #hint, #log")?.blur());
 
   function place(x, y) {
     if (!showMarker) return;
@@ -262,7 +271,7 @@ export function createUi(screen, levels, { current = 0, skills = ["glow"], onSki
         } else go(meta.index + 1);
       };
       open(winD);
-      next.focus();
+      if (!byPointer) next.focus();
     },
   };
 }
