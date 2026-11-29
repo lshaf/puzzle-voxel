@@ -8,7 +8,7 @@ const TARGETS = {
 
 export default defineConfig(({ mode }) => {
   const target = TARGETS[mode];
-  if (!target) return { server: { open: false }, build: { target: "es2022", rollupOptions: { input: ["index.html"] } } };
+  if (!target) return { base: "./", server: { open: false }, build: { target: "es2022", rollupOptions: { input: ["index.html"] } } };
   return {
     plugins: [
       viteSingleFile(),
